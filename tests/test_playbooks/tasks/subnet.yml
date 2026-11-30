@@ -21,6 +21,7 @@
     permissions: "{{ subnet.permissions | default(omit) }}"
     dns_recursive: "{{ subnet.dns_recursive | default(omit) }}"
     dns_records: "{{ subnet.dns_records | default(omit) }}"
+    resolve_dns: "{{ subnet.resolve_dns | default(omit) }}"
     allow_requests: "{{ subnet.allow_requests | default(omit) }}"
     scan_agent: "{{ subnet.scan_agent | default(omit) }}"
     ping_subnet: "{{ subnet.ping_subnet | default(omit) }}"
