@@ -108,6 +108,11 @@ options:
         type: bool
         required: false
         default: no
+    resolve_dns:
+        description: Controls if IP addresses of the subnet are resolved to hostnames via DNS ("Resolve DNS names")
+        type: bool
+        required: false
+        default: no
     allow_requests:
         description: Controls if IP requests are allowed for subnet
         type: bool
@@ -215,6 +220,7 @@ def main():
             permissions=dict(type='json'),
             dns_recursive=dict(type='bool', phpipam_name='DNSrecursive'),
             dns_records=dict(type='bool', phpipam_name='DNSrecords'),
+            resolve_dns=dict(type='bool', phpipam_name='resolveDNS'),
             allow_requests=dict(type='bool'),
             scan_agent=dict(type='entity', controller='tools/scanagents'),
             ping_subnet=dict(type='bool'),
